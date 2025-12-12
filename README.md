@@ -1,0 +1,3 @@
+This is a respository where I plan on documenting my learning process of stm32.
+this repo will contain all the mistakes i make and ever small program i write (hopefully)
+idk how its gonna go...
